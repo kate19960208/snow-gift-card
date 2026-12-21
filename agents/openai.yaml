@@ -1,0 +1,4 @@
+interface:
+  display_name: "雪境星笺 · 手势贺卡"
+  short_description: "定制星树造型与颜色、礼盒、惊喜礼物和昵称祝福，生成四幕互动贺卡"
+  default_prompt: "用 $snow-gift-card 为小鹿制作薄荷绿星树、蓝紫礼盒和心形吊坠的互动圣诞贺卡。"
